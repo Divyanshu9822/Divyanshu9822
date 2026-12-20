@@ -2,21 +2,12 @@
 
 ### 🧰 what i build with
 
-**⚙️ backend**
-
-<p><img src="./assets/icons/py.svg" width="36" alt="Python"><img src="./assets/icons/go.svg" width="36" alt="Go"><img src="./assets/icons/fastapi.svg" width="36" alt="FastAPI"><img src="./assets/icons/django.svg" width="36" alt="Django"><img src="./assets/icons/flask.svg" width="36" alt="Flask"><img src="./assets/icons/nodejs.svg" width="36" alt="Node.js"><img src="./assets/icons/express.svg" width="36" alt="Express"></p>
-
-**🗄️ data & messaging**
-
-<p><img src="./assets/icons/postgres.svg" width="36" alt="PostgreSQL"><img src="./assets/icons/mysql.svg" width="36" alt="MySQL"><img src="./assets/icons/mongodb.svg" width="36" alt="MongoDB"><img src="./assets/icons/redis.svg" width="36" alt="Redis"><img src="./assets/icons/kafka.svg" width="36" alt="Kafka"><img src="./assets/icons/rabbitmq.svg" width="36" alt="RabbitMQ"><img src="./assets/icons/docker.svg" width="36" alt="Docker"></p>
-
-**🤖 gen ai & agents**
-
-<p><img src="./assets/icons/mcp.svg" width="36" alt="MCP"><img src="./assets/icons/qdrant.svg" width="36" alt="Qdrant"><img src="./assets/icons/chroma.svg" width="36" alt="Chroma"><img src="./assets/icons/langchain.svg" width="36" alt="LangChain"><img src="./assets/icons/langgraph.svg" width="36" alt="LangGraph"><img src="./assets/icons/openai.svg" width="36" alt="OpenAI"><img src="./assets/icons/anthropic.svg" width="36" alt="Anthropic"><img src="./assets/icons/gemini.svg" width="36" alt="Gemini"></p>
-
-**🎨 frontend, where it all started**
-
-<p><img src="./assets/icons/ts.svg" width="36" alt="TypeScript"><img src="./assets/icons/react.svg" width="36" alt="React"><img src="./assets/icons/nextjs.svg" width="36" alt="Next.js"><img src="./assets/icons/svelte.svg" width="36" alt="Svelte"><img src="./assets/icons/tailwind.svg" width="36" alt="Tailwind CSS"></p>
+<table>
+<tr><td>⚙️ <b>backend</b></td><td><img src="./assets/icons/py.svg" width="36" alt="Python"><img src="./assets/icons/go.svg" width="36" alt="Go"><img src="./assets/icons/fastapi.svg" width="36" alt="FastAPI"><img src="./assets/icons/django.svg" width="36" alt="Django"><img src="./assets/icons/flask.svg" width="36" alt="Flask"><img src="./assets/icons/nodejs.svg" width="36" alt="Node.js"><img src="./assets/icons/express.svg" width="36" alt="Express"></td></tr>
+<tr><td>🗄️ <b>data &amp; messaging</b></td><td><img src="./assets/icons/postgres.svg" width="36" alt="PostgreSQL"><img src="./assets/icons/mysql.svg" width="36" alt="MySQL"><img src="./assets/icons/mongodb.svg" width="36" alt="MongoDB"><img src="./assets/icons/redis.svg" width="36" alt="Redis"><img src="./assets/icons/kafka.svg" width="36" alt="Kafka"><img src="./assets/icons/rabbitmq.svg" width="36" alt="RabbitMQ"><img src="./assets/icons/docker.svg" width="36" alt="Docker"></td></tr>
+<tr><td>🤖 <b>gen ai &amp; agents</b></td><td><img src="./assets/icons/mcp.svg" width="36" alt="MCP"><img src="./assets/icons/qdrant.svg" width="36" alt="Qdrant"><img src="./assets/icons/chroma.svg" width="36" alt="Chroma"><img src="./assets/icons/langchain.svg" width="36" alt="LangChain"><img src="./assets/icons/langgraph.svg" width="36" alt="LangGraph"><img src="./assets/icons/openai.svg" width="36" alt="OpenAI"><img src="./assets/icons/anthropic.svg" width="36" alt="Anthropic"><img src="./assets/icons/gemini.svg" width="36" alt="Gemini"></td></tr>
+<tr><td>🎨 <b>frontend</b><br><sub>where it all started</sub></td><td><img src="./assets/icons/ts.svg" width="36" alt="TypeScript"><img src="./assets/icons/react.svg" width="36" alt="React"><img src="./assets/icons/nextjs.svg" width="36" alt="Next.js"><img src="./assets/icons/svelte.svg" width="36" alt="Svelte"><img src="./assets/icons/tailwind.svg" width="36" alt="Tailwind CSS"></td></tr>
+</table>
 
 ### ⏱️ hours in the editor
 
